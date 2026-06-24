@@ -47,7 +47,7 @@ gather_dir  "$XDG_CONFIG/zed"     "config/zed"
 gather_dir  "$XDG_CONFIG/ghostty" "config/ghostty"
 
 # --- tmux ---
-gather_file "$HOME/.tmux.conf"    "home/.tmux.conf"
+gather_file "$XDG_CONFIG/tmux"    "config/tmux"
 
 # --- vim ---
 gather_file "$HOME/.vimrc"        "home/.vimrc"

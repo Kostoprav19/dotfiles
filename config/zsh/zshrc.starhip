@@ -26,13 +26,25 @@ bindkey "^[[1;5D" backward-word
 autoload -Uz compinit
 compinit -C
 
-#source <(kubectl completion zsh)
+source <(kubectl completion zsh)
 
 
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$PATH:/home/daniels/bin"
-eval "$(/home/linuxbrew/.linuxbrew/bin/mise activate zsh)"
+eval "$(/home/daniels/.local/bin/mise activate zsh)"
 eval "$(uv generate-shell-completion zsh)"
 eval "$(zoxide init zsh)"
 
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
+
+# Auto-mount VeraCrypt vault on login (prompts for password, skips if already mounted)
+vault_mount() {
+  mkdir -p "$HOME/vault-mnt"
+  if veracrypt --text --list 2>/dev/null | grep -q "$HOME/vault.hc"; then
+    return 0
+  fi
+  echo "Mounting VeraCrypt vault (~/vault.hc)..."
+  sudo veracrypt --text "$HOME/vault.hc" "$HOME/vault-mnt" --pim=0 --keyfiles="" --protect-hidden=no
+  sudo chown "$USER:$USER" "$HOME/vault-mnt"
+}
+vault_mount
