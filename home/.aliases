@@ -1,0 +1,20 @@
+function proxy_off() {
+    unset http_proxy
+    unset https_proxy
+    unset HTTP_PROXY
+    unset HTTPS_PROXY
+    unset no_proxy
+    unset NO_PROXY
+}
+alias ssh='TERM=xterm-256color ssh'
+alias ks='kubectl -n kube-system'
+alias k='kubectl'
+alias vi='nvim'
+alias cat='batcat'
+alias bat='batcat'
+alias tfa='terraform apply'
+alias tfp='terraform plan'
+alias tf='terraform'
+alias ll='ls -alh'
+alias k9s='TERM=xterm-256color k9s'
+alias assume="source /home/linuxbrew/.linuxbrew/bin/assume"

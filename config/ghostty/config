@@ -1,0 +1,31 @@
+theme = catppuccin-mocha.conf
+font-size = 14
+window-height = 40
+window-width = 120
+copy-on-select = clipboard
+mouse-hide-while-typing = true
+window-decoration = true
+macos-option-as-alt = true
+font-family = "JetBrains Mono"
+
+shell-integration = zsh
+keybind = ctrl+n=new_window
+
+keybind = ctrl+v=paste_from_clipboard
+keybind = ctrl+h=goto_split:left
+keybind = ctrl+j=goto_split:bottom
+keybind = ctrl+k=goto_split:top
+keybind = ctrl+l=goto_split:right
+
+keybind = ctrl+a>h=new_split:left
+keybind = ctrl+a>j=new_split:down
+keybind = ctrl+a>k=new_split:up
+keybind = ctrl+a>l=new_split:right
+keybind = ctrl+a>f=toggle_split_zoom
+
+keybind = ctrl+a>n=next_tab
+keybind = ctrl+a>p=previous_tab
+
+keybind = super+r=reload_config
+
+window-save-state = always

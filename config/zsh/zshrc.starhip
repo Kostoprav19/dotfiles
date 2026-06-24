@@ -1,0 +1,38 @@
+eval "$(starship init zsh)"
+source $HOME/.aliases
+
+# History
+export HISTFILE=~/.zsh_history
+export HISTSIZE=100000
+export SAVEHIST=100000
+setopt HIST_IGNORE_DUPS
+setopt SHARE_HISTORY
+
+source ~/.config/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
+source ~/.config/zsh/plugins/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh
+
+source <(fzf --zsh)
+
+autoload -U up-line-or-beginning-search
+autoload -U down-line-or-beginning-search
+zle -N up-line-or-beginning-search
+zle -N down-line-or-beginning-search
+bindkey "${terminfo[kcuu1]}" up-line-or-beginning-search # Up
+bindkey "${terminfo[kcud1]}" down-line-or-beginning-search # Down
+bindkey "^[[1;5C" forward-word
+bindkey "^[[1;5D" backward-word
+
+# Autocompletion
+autoload -Uz compinit
+compinit -C
+
+#source <(kubectl completion zsh)
+
+
+export PATH="$HOME/.local/bin:$PATH"
+export PATH="$PATH:/home/daniels/bin"
+eval "$(/home/linuxbrew/.linuxbrew/bin/mise activate zsh)"
+eval "$(uv generate-shell-completion zsh)"
+eval "$(zoxide init zsh)"
+
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
