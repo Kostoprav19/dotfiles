@@ -1,0 +1,33 @@
+[user]
+	name = Daniels Atkacuns
+	email = {{ .email }}
+[init]
+	defaultBranch = main
+[core]
+	editor = vim
+[pull]
+	rebase = true
+[alias]
+	st = status
+	co = checkout
+	br = branch
+	ci = commit
+	cm = commit -m
+	aa = add --all
+	df = diff
+	dc = diff --cached
+	lg = log --oneline --graph --decorate
+	last = log -1 HEAD
+	unstage = reset HEAD --
+	amend = commit --amend --no-edit
+	sync = !git switch main && git pull
+	stashall = stash push --all
+	cleanup = !git fetch -p && git for-each-ref --format=\"%(refname:short) %(upstream:track)\" refs/heads | awk \"\\$2 == \\\"[gone]\\\" {print \\$1}\" | xargs -r git branch -D && git branch --merged | grep -vE \"^[*+]|^ +(main|master)$\" | xargs -r git branch -d
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential]
+	helper = store

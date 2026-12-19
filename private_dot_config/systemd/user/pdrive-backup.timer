@@ -1,0 +1,11 @@
+[Unit]
+Description=Back up ~/pdrive to Proton Drive daily
+
+[Timer]
+OnCalendar=*-*-* 10:00
+Persistent=true
+RandomizedDelaySec=15min
+Unit=pdrive-backup.service
+
+[Install]
+WantedBy=timers.target

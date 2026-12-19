@@ -1,0 +1,5 @@
+{{- $email := promptStringOnce . "email" "Git email for this host" -}}
+{{- $vaultAddr := promptStringOnce . "vaultAddr" "VAULT_ADDR for this host (empty for none)" -}}
+[data]
+    email = {{ $email | quote }}
+    vaultAddr = {{ $vaultAddr | quote }}

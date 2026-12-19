@@ -1,0 +1,10 @@
+{{ if ne .chezmoi.os "linux" }}
+.selected_editor
+.config/autostart
+.config/flameshot
+.config/systemd
+.config/vicinae
+.config/mimeapps.list
+.config/Code
+.local/bin/vicinae-watchdog.sh
+{{ end }}

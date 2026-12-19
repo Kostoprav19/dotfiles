@@ -1,0 +1,149 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "disable_ai": false,
+  "language_models": {
+    "ollama": {
+      "api_url": "http://localhost:11434"
+    },
+    "opencode": {
+      "show_zen_models": false
+    }
+  },
+  "hover_popover_sticky": true,
+  "sticky_scroll": {
+    "enabled": true
+  },
+  "cli_default_open_behavior": "new_window",
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "agent": {
+    "commit_message_model": {
+      "provider": "ollama",
+      "model": "qwen2.5-coder:7b"
+    },
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "git_panel": {
+    "tree_view": false,
+    "dock": "left",
+  },
+  "diff_view_style": "split",
+  "auto_install_extensions": {
+    "catppuccin": true,
+    "catppuccin icons": true,
+    "git-firefly": true,
+  },
+  "current_line_highlight": "none",
+  "tab_bar": {
+    "show_pinned_tabs_in_separate_row": false,
+  },
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+  },
+  "search": {
+    "button": true,
+  },
+  "title_bar": {
+    "show_project_items": true,
+  },
+  "toolbar": {
+    "selections_menu": false,
+    "quick_actions": false,
+    "breadcrumbs": false,
+  },
+  "autosave": "on_window_change",
+  "edit_predictions": {
+    "ollama": {
+      "model": "qwen2.5-coder:7b-base",
+      "api_url": "http://localhost:11434"
+    },
+    "provider": "zed",
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "default_config_options": {
+        "ultracode": false,
+        "effort": "low",
+        "fast": false,
+        "model": "fable",
+        "mode": "auto"
+      },
+      "type": "registry"
+    },
+    "opencode": {
+      "type": "registry"
+    },
+    "cursor": {
+      "favorite_config_option_values": {
+        "context": [
+          "1m"
+        ]
+      },
+      "default_config_options": {
+        "context": "1m",
+        "effort": "xhigh",
+        "model": "muse-spark-1.3"
+      },
+      "type": "registry",
+    },
+  },
+  "buffer_font_family": "JetBrains Mono",
+  "icon_theme": "Catppuccin Mocha",
+  "buffer_font_features": {
+    "calt": false,
+    "liga": false,
+  },
+  "base_keymap": "VSCode",
+  "ensure_final_newline_on_save": true,
+  "remove_trailing_whitespace_on_save": true,
+  "tab_size": 2,
+  "terminal": {
+    "flexible": true,
+    "detect_venv": {
+      "on": {
+        "directories": [".env", "env", ".venv", "venv"],
+        "activate_script": "default",
+      },
+    },
+    "dock": "bottom",
+    "alternate_scroll": "on",
+    "max_scroll_history_lines": 100000,
+    "keep_selection_on_copy": false,
+    "copy_on_select": true,
+    "shell": {
+      "program": "zsh",
+    },
+  },
+  "vim_mode": false,
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "Catppuccin Macchiato",
+    "dark": "Catppuccin Mocha",
+  },
+  "project_panel": {
+    // https://zed.dev/docs/configuring-zed#project-panel
+    "default_width": 225,
+    "button": true,
+    "dock": "left",
+    "git_status": true,
+  },
+}

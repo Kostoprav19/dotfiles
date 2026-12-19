@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Vicinae watchdog periodically
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=30s
+Unit=vicinae-watchdog.service
+
+[Install]
+WantedBy=timers.target

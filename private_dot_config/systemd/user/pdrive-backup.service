@@ -1,0 +1,6 @@
+[Unit]
+Description=Back up ~/pdrive to Proton Drive
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/backup-pdrive.sh

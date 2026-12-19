@@ -1,0 +1,6 @@
+[Unit]
+Description=Vicinae watchdog check
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/vicinae-watchdog.sh

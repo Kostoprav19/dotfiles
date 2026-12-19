@@ -1,0 +1,6 @@
+[Unit]
+Description=Back up dotfiles to ~/pdrive
+
+[Service]
+Type=oneshot
+ExecStart=%h/backup-dotfiles.sh

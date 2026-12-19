@@ -1,0 +1,11 @@
+[Unit]
+Description=Back up dotfiles daily
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+RandomizedDelaySec=15min
+Unit=dotfiles-backup.service
+
+[Install]
+WantedBy=timers.target

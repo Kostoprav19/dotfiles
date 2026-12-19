@@ -1,0 +1,30 @@
+[Default Applications]
+text/html=brave-origin.desktop
+x-scheme-handler/http=brave-origin.desktop
+x-scheme-handler/https=brave-origin.desktop
+x-scheme-handler/about=brave-origin.desktop
+x-scheme-handler/unknown=brave-origin.desktop
+application/vnd.debian.binary-package=snap-store_snap-store.desktop
+application/json=org.gnome.TextEditor.desktop
+video/x-matroska=vlc_vlc.desktop
+video/quicktime=vlc_vlc.desktop
+text/markdown=org.gnome.TextEditor.desktop
+application/msword=onlyoffice-desktopeditors_onlyoffice-desktopeditors.desktop
+x-scheme-handler/slack=slack.desktop
+x-scheme-handler/openwhispr=open-whispr.desktop
+text/plain=org.gnome.TextEditor.desktop
+x-scheme-handler/webcal=brave-origin.desktop
+x-scheme-handler/opencode=ai.opencode.desktop.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+x-scheme-handler/claude=com.anthropic.Claude.desktop
+x-scheme-handler/zsa=ZSTray.desktop
+
+[Added Associations]
+application/vnd.debian.binary-package=snap-store_snap-store.desktop;
+application/json=org.gnome.TextEditor.desktop;
+video/x-matroska=vlc_vlc.desktop;
+video/quicktime=vlc_vlc.desktop;
+text/markdown=org.gnome.TextEditor.desktop;
+application/msword=onlyoffice-desktopeditors_onlyoffice-desktopeditors.desktop;
+application/octet-stream=keepassxc_keepassxc.desktop;
+text/plain=drawio_drawio.desktop;org.gnome.TextEditor.desktop;
