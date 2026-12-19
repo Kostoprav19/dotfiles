@@ -7,4 +7,5 @@
 .config/mimeapps.list
 .config/Code
 .local/bin/vicinae-watchdog.sh
+.local/bin/backup-pdrive.sh
 {{ end }}

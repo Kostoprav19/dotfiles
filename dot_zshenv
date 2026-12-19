@@ -1,4 +1,4 @@
 
-fpath=(/home/daniels/.granted/zsh_autocomplete/assume/ $fpath)
+fpath=($HOME/.granted/zsh_autocomplete/assume/ $fpath)
 
-fpath=(/home/daniels/.granted/zsh_autocomplete/granted/ $fpath)
+fpath=($HOME/.granted/zsh_autocomplete/granted/ $fpath)

@@ -117,6 +117,6 @@ if ! shopt -oq posix; then
 fi
 
 # opencode
-export PATH=/home/daniels/.opencode/bin:$PATH
+export PATH=$HOME/.opencode/bin:$PATH
 
 [ -f ~/.fzf.bash ] && source ~/.fzf.bash
